@@ -10,9 +10,9 @@ import { Suspense } from "react"
 const geistSans = GeistSans({ subsets: ["latin"] }) // Changed variable name and font
 
 export const metadata: Metadata = {
-  title: "v0 Feedback App",
-  description: "Manage and track v0 feedback and feature requests for the v0 Feedback App.",
-  generator: "v0.dev",
+  title: "Products Feedback - Feedback Management System",
+  description: "A comprehensive feedback management system for tracking product feedback, feature requests, and user suggestions with categories, priorities, and status tracking.",
+  generator: "Next.js",
   icons: {
     icon: "/favicon.ico",
     shortcut: "/favicon.ico",
@@ -26,15 +26,15 @@ export const metadata: Metadata = {
         url: "/og-image.png",
         width: 1194,
         height: 834,
-        alt: "v0 Feedback App - Manage and track feedback and feature requests",
+        alt: "Products Feedback - Comprehensive feedback management system",
       },
     ],
     type: "website",
   },
   twitter: {
     card: "summary_large_image",
-    title: "v0 Feedback App",
-    description: "Manage and track v0 feedback and feature requests for the v0 Feedback App.",
+    title: "Products Feedback - Feedback Management System",
+    description: "A comprehensive feedback management system for tracking product feedback, feature requests, and user suggestions.",
     images: ["/og-image.png"],
   },
 }
